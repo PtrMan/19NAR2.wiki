@@ -1,7 +1,7 @@
 # Procedural
 ## goal deduction (backward)
-> a!
-> (&/, x, y) =/> a
-> |- ded
-> (&/, x, y)!
+> a!<br/>
+> (&/, x, y) =/> a<br/>
+> |- ded<br/>
+> (&/, x, y)!<br/>
 ## revision
