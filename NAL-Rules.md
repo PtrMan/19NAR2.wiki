@@ -6,6 +6,6 @@
 > (&/, x, y)!<br/>
 ## structural deducation (forward/backward)
 > (&/, a, b)!<br/>
-> |- structural ded<br/>
+> |- structural ded, desire ded<br/>
 > a! <br/>
 ## revision
