@@ -4,4 +4,8 @@
 > (&/, x, y) =/> a.<br/>
 > |- ded<br/>
 > (&/, x, y)!<br/>
+## structural deducation (forward/backward)
+> (&/, a, b)!<br/>
+> |- structural ded<br/>
+> a! <br/>
 ## revision
