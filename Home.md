@@ -1,1 +1,2 @@
-Welcome to the 19NAR2 wiki!
+# NAL
+[NAL rules](NAL Rules)
