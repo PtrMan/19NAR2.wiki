@@ -8,7 +8,8 @@ Declarative attention is implemented with an agenda like mechanism based on a "f
 Sentences are stored in "procedural nodes". Nodes were first implemented in ALANN.
 
 ## Decision making
-TODO
+### TV
+The TV of declarative impl seq's is stored as explicit success and count integer values. They are used to compute frequency and confidence as described in the publications of AERA.
 ## Forward-Planner
 Forward planning is done similar to OpenNARS by considering current event(s) and trying to combine them with impl seq
 > a. :|:<br/>
