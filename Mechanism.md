@@ -3,6 +3,9 @@ Documentation of the technological origins of the used mechanisms.
 # Declarative
 Declarative attention is implemented with an agenda like mechanism based on a "flat" table. This was heavily inspired by the "agenda" Mechanism which was used in AM("Automated Mathematician") and EURIKSO.
 
+## Storage
+Declarative knowledge is stored in Nodes like in ALANN.
+
 # Procedural
 ## Storage
 Sentences are stored in "procedural nodes". Nodes were first implemented in ALANN.
