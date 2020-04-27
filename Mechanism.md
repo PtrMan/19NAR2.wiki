@@ -11,8 +11,8 @@ Sentences are stored in "procedural nodes". Nodes were first implemented in ALAN
 TODO
 ## Forward-Planner
 Forward planning is done similar to OpenNARS by considering current event(s) and trying to combine them with impl seq
-> a. :|:
-> <(a &/ ^x) =/> z>.
+> a. :|:<br/>
+> <(a &/ ^x) =/> z>.<br/>
 where z must be a goal which is "hit".
 
 ## Backward-Planner
