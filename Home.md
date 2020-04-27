@@ -1,4 +1,4 @@
 # NAL
-[NAL Rules]
+(NAL Rules)[NAL Rules]
 # Technological origins
-[Mechanism]
+(Mechanism)[Mechanism]
