@@ -4,6 +4,7 @@
 > event a.<br/>
 > |- ded<br/>
 > event op()!<br/>
+
 is used for deriving ops for goal driven behaviour
 ## goal deduction (backward)
 > a!<br/>
