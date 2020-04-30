@@ -20,6 +20,6 @@ Forward planning is done similar to OpenNARS by considering current event(s) and
 where z must be a goal which is "hit".
 
 ## Backward-Planner
-The backward planner is heavily inspired by AERA and is using NAL as described by Dr. Pei Wang
+The backward planner is heavily inspired by [AERA](https://github.com/PtrMan/19NAR2/wiki/References) and is using NAL as described by Dr. Pei Wang
 * goals are stored explicit in a table "goal table" and can get "hit"
 * take goal from table and try to derive new goal(s) with impl seq
