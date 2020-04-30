@@ -15,5 +15,6 @@ is used for deriving ops for goal driven behaviour
 > (&/, a, b)!<br/>
 > |- structural ded, desire ded<br/>
 > a! <br/>
+
 is used to derive goals
 ## revision
