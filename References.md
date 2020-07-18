@@ -8,6 +8,10 @@ THE document describing all ideas behind AERA
 <br/>
 <br/>
 
+[Predictive Heuristics for Decision-Making  in Real-World Environments](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.309.5864&rep=rep1&type=pdf)<br />
+Planning and Decision making<br />
+<br />
+
 [Autonomous Acquisition of Natural Language](http://alumni.media.mit.edu/~kris/ftp/AAoNL-wHeadr.pdf)<br/>
 Talks about NLP in AERA, has some useful points.
 <br/>
