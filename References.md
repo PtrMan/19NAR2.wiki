@@ -8,7 +8,7 @@ THE document describing all ideas behind AERA
 <br/>
 <br/>
 
-[Predictive Heuristics for Decision-Making  in Real-World Environments](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.309.5864&rep=rep1&type=pdf)<br />
+[Predictive Heuristics for Decision-Making  in Real-World Environments](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=7345cc4249ac7100158248e2139f29a808c63484)<br />
 Planning and Decision making<br />
 <br />
 
